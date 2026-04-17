@@ -1,6 +1,17 @@
 <?php declare(strict_types=1);
 
-require_once __DIR__ . '/../../../../../../vendor/autoload.php';
+$autoloadCandidates = [
+    __DIR__ . '/../vendor/autoload.php',
+    __DIR__ . '/../../../../../../vendor/autoload.php',
+];
+
+foreach ($autoloadCandidates as $autoloadFile) {
+    if (is_file($autoloadFile)) {
+        require_once $autoloadFile;
+
+        break;
+    }
+}
 
 spl_autoload_register(static function (string $class): void {
     $prefix = 'Scop\\SimpleOAuth2\\';

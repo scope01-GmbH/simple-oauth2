@@ -1,0 +1,43 @@
+{
+  "name": "scop/simple-oauth2",
+  "description": "Lightweight OAuth2 client credentials middleware for Guzzle by Scope01 GmbH (https://scope01.com/)",
+  "type": "library",
+  "license": "MIT",
+  "version": "v0.1.0",
+  "homepage": "https://github.com/scope01-GmbH/simple-oauth2",
+  "keywords": [
+    "oauth2",
+    "guzzle",
+    "middleware",
+    "client-credentials",
+    "bearer-token"
+  ],
+  "authors": [
+    {
+      "name": "Scope01 GmbH",
+      "role": "Manufacturer",
+      "homepage": "https://scope01.com/"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/scope01-GmbH/simple-oauth2/issues",
+    "source": "https://github.com/scope01-GmbH/simple-oauth2"
+  },
+  "require": {
+    "php": "^8.1",
+    "guzzlehttp/guzzle": "^7.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Scop\\SimpleOAuth2\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Scop\\SimpleOAuth2\\Tests\\": "tests/"
+    }
+  }
+}
